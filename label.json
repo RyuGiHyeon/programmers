@@ -1,0 +1,27 @@
+[
+  { "name": "P: 🅰️ baekjoon", "color": "0076c0", "description": "Platform: Baekjoon" },
+  { "name": "P: 🅿️ programmers", "color": "1e2a3c", "description": "Platform: Programmers" },
+  { "name": "P: 🅻 leetcode", "color": "f89f1b", "description": "Platform: LeetCode" },
+
+  { "name": "S: 📝 todo", "color": "ededed", "description": "Status: 풀 예정" },
+  { "name": "S: 🚧 in-progress", "color": "fef2c0", "description": "Status: 풀이 중" },
+  { "name": "S: ✅ solved", "color": "0e8a16", "description": "Status: 해결 완료" },
+  { "name": "S: 🔄 review", "color": "d93f0b", "description": "Status: 복습 필요" },
+
+  { "name": "D: ⭐ lv1", "color": "c2e0c6", "description": "Difficulty: 초급" },
+  { "name": "D: ⭐⭐ lv2", "color": "f9d0c4", "description": "Difficulty: 중급" },
+  { "name": "D: ⭐⭐⭐ lv3", "color": "f1d0ff", "description": "Difficulty: 고급" },
+  { "name": "D: 🥉 bronze", "color": "ad5600", "description": "Difficulty: Bronze" },
+  { "name": "D: 🥈 silver", "color": "435f7a", "description": "Difficulty: Silver" },
+  { "name": "D: 🥇 gold", "color": "ec9a00", "description": "Difficulty: Gold" },
+  { "name": "D: 💎 platinum", "color": "27e2a4", "description": "Difficulty: Platinum" },
+
+  { "name": "A: 📊 array", "color": "0052cc", "description": "Algorithm: 배열" },
+  { "name": "A: 🔤 string", "color": "0052cc", "description": "Algorithm: 문자열" },
+  { "name": "A: 🔍 dfs", "color": "5319e7", "description": "Algorithm: DFS" },
+  { "name": "A: 🌐 bfs", "color": "5319e7", "description": "Algorithm: BFS" },
+  { "name": "A: 🏃 dp", "color": "006b75", "description": "Algorithm: DP" },
+  { "name": "A: 🤑 greedy", "color": "fbca04", "description": "Algorithm: Greedy" },
+  { "name": "A: ⚖️ binary-search", "color": "1d76db", "description": "Algorithm: 이진탐색" },
+  { "name": "A: 🛠️ implementation", "color": "bfd4f2", "description": "Algorithm: 구현" }
+]
